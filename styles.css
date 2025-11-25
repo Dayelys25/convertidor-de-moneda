@@ -1,0 +1,129 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.converter-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.input-group, .select-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, .result-area {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.currency-selectors {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.currency-selectors .select-group {
+    flex: 1;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.currency-selectors .select-group:first-child {
+    margin-left: 0;
+}
+
+.currency-selectors .select-group:last-child {
+    margin-right: 0;
+}
+
+.swap-button button {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #007bff;
+    cursor: pointer;
+    transition: transform 0.2s;
+    padding: 5px;
+}
+
+.swap-button button:hover {
+    transform: rotate(180deg);
+}
+
+#convert-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+#convert-button:hover {
+    background-color: #218838;
+}
+
+/* Nuevo estilo para el área de resultado */
+.result-area {
+    margin-top: 30px; /* Un poco más de espacio */
+    padding: 20px; /* Más padding para que el contenido respire */
+    background: linear-gradient(145deg, #e0e0e0, #f0f0f0); /* Degradado suave para el fondo */
+    border-radius: 12px; /* Bordes más redondeados */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15), /* Sombra más pronunciada */
+                inset 0 0 5px rgba(255, 255, 255, 0.5); /* Sombra interna para efecto de "profundidad" */
+    text-align: center;
+    font-size: 1.3rem; /* Tamaño de fuente un poco más grande para el resultado */
+    font-weight: bold;
+    color: #0056b3; /* Un azul más oscuro y legible */
+    transition: all 0.3s ease-in-out; /* Transición suave para futuras interacciones */
+    min-height: 70px; /* Asegura un tamaño mínimo incluso si el texto es corto */
+    display: flex; /* Usar flexbox para centrar el texto verticalmente */
+    align-items: center; /* Centrado vertical */
+    justify-content: center; /* Centrado horizontal */
+}
+
+/* Estilo para el párrafo del resultado dentro del área */
+#result {
+    margin: 0; /* Asegura que no haya márgenes extra en el párrafo */
+    line-height: 1.4; /* Mejora la legibilidad */
+}
+
+/* Opcional: Estilo para cuando el resultado es un mensaje de error */
+.result-area.error {
+    background: linear-gradient(145deg, #ffcdd2, #ef9a9a); /* Fondo rojo claro */
+    color: #d32f2f; /* Texto rojo oscuro */
+    box-shadow: 0 6px 15px rgba(255, 0, 0, 0.25);
+}
